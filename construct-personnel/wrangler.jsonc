@@ -1,0 +1,8 @@
+{
+  "name": "construct-personnel",
+  "compatibility_date": "2026-12-03",
+  "assets": {
+    "directory": "."
+  },
+  "workers_dev": true
+}
